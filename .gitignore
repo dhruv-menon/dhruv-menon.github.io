@@ -5,6 +5,7 @@
 archive/*
 !archive/
 !archive/llm-competence.html
+!archive/attention-transformers.html
 
 # Editor and OS metadata.
 .vscode/
